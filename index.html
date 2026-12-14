@@ -223,6 +223,17 @@
                     alt="Get it on Google Play"
                     style="height: 60px; width: auto;"
                 />
+                <img id="google-badge" src="/images/google-badge-en.png" alt="Get it on Google Play">
+
+<script>
+  const userLang = navigator.language || navigator.userLanguage;
+  const badge = document.getElementById('google-badge');
+
+  if (userLang && userLang.toLowerCase().startsWith('pl')) {
+    badge.src = '/images/google-badge-pl.png';
+    badge.alt = 'Pobierz z Google Play';
+  }
+</script>    
                 </a>
                 <br>
                 <br>
