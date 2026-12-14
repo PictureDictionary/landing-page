@@ -218,22 +218,17 @@
                 <h1 data-i18n="heroTitle4">For kids from 3 years old.</h1>
                 <p data-i18n="heroSubtitle">One-time purchase. No subscriptions, no hidden fees. No ads inside the app.</p>
                 <a href="https://play.google.com/store/apps/details?id=eu.msz.picturedictionary" target="_blank" rel="noopener noreferrer">
-                <img    
-                    src="google-play-badge.png"
-                    alt="Get it on Google Play"
-                    style="height: 60px; width: auto;"
-                />
                 <img id="google-badge" src="/images/google-badge-en.png" alt="Get it on Google Play">
 
-<script>
-  const userLang = navigator.language || navigator.userLanguage;
-  const badge = document.getElementById('google-badge');
+                <script>
+                  const userLang = navigator.language || navigator.userLanguage;
+                  const badge = document.getElementById('google-badge');
 
-  if (userLang && userLang.toLowerCase().startsWith('pl')) {
-    badge.src = '/images/google-badge-pl.png';
-    badge.alt = 'Pobierz z Google Play';
-  }
-</script>    
+                  if (userLang && userLang.toLowerCase().startsWith('pl')) {
+                    badge.src = '/images/google-badge-pl.png';
+                    badge.alt = 'Pobierz z Google Play';
+                  }
+                </script>    
                 </a>
                 <br>
                 <br>
